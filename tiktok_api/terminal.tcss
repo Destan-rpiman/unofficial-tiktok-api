@@ -1,0 +1,60 @@
+Screen {
+    background: #090d13;
+    color: #e7edf5;
+}
+Header { background: #111923; color: #9aabba; }
+Footer { background: #111923; }
+#hero { height: 5; padding: 1 2 0 2; }
+#wordmark { height: 1; text-style: bold; }
+.muted { color: #8b9cac; height: auto; }
+.eyebrow { color: #25f4ee; text-style: bold; height: 1; }
+.section-title { height: 2; text-style: bold; padding-top: 1; }
+.field-label { color: #8b9cac; height: 2; padding-top: 1; }
+#workspace { height: 1fr; padding: 0 2 1 2; }
+#sidebar {
+    width: 36;
+    padding: 1 2;
+    background: #111923;
+    border: round #263543;
+    margin-right: 1;
+}
+#steps { height: auto; padding: 1 0; color: #b9c8d5; }
+#sidebar Button { width: 100%; margin-bottom: 1; }
+#cookie-path { width: 100%; }
+#cookie-status { color: #f3bd6b; height: auto; padding-bottom: 1; }
+#cookie-status.ready { color: #25f4ee; }
+.privacy-heading { margin-top: 1; margin-bottom: 1; }
+#privacy-note { padding-bottom: 1; }
+#links { padding-top: 1; }
+#main-panel { width: 1fr; }
+#session-status { height: auto; min-height: 3; background: #111923; border-left: thick #25f4ee; padding: 1 2; }
+#recipient-row { height: 3; margin-top: 1; }
+#recipient { width: 1fr; }
+#recipient-row Button { min-width: 10; width: auto; margin-left: 1; }
+#chat-heading { height: 2; padding-top: 1; color: #8b9cac; }
+#timeline { height: 1fr; min-height: 5; padding: 1 2; border: round #263543; background: #0d131c; }
+#composer { height: auto; padding: 1 0 0 0; }
+#kind { width: 34; margin-top: 1; }
+#message { height: 5; background: #111923; border: round #263543; }
+#media-path { height: 3; }
+#send-row { height: 3; margin-top: 1; }
+#compose-hint { width: 1fr; content-align: left middle; height: 3; }
+#send-row Button { width: auto; min-width: 12; margin-left: 1; }
+#disclaimer { height: auto; padding-top: 1; }
+Input { background: #111923; border: tall #263543; }
+Input:focus, TextArea:focus { border: tall #25f4ee; }
+Button { background: #1b2835; color: #e7edf5; border: tall #263543; }
+Button:hover { background: #293d4c; }
+Button.-primary { background: #fe2c55; color: white; border: tall #fe2c55; text-style: bold; }
+Button.-primary:hover { background: #de2449; }
+Button:disabled { opacity: 35%; }
+.compact #workspace { layout: vertical; padding: 0 1; overflow-y: auto; }
+.compact #sidebar { width: 100%; height: 15; margin: 0 0 1 0; }
+.compact #main-panel { width: 100%; height: 34; }
+.compact #hero { padding-left: 1; }
+.compact #compose-hint { display: none; }
+ConfirmSend { align: center middle; background: #090d13 80%; }
+#confirm-dialog { width: 62; max-width: 95%; height: auto; padding: 2 3; border: round #fe2c55; background: #111923; }
+#confirm-summary { height: auto; padding: 1 0; text-style: bold; }
+.button-row { height: 3; margin-top: 1; align-horizontal: right; }
+.button-row Button { margin-left: 1; }

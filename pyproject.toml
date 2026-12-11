@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unofficial-tiktok-api"
+version = "0.1.0"
+description = "Private-first TikTok DM terminal with Textual and Firefox Cookie-Editor authentication"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["pycryptodome>=3.20,<4", "textual>=6,<9"]
+
+[project.scripts]
+unofficial-tiktok = "tiktok_api.cli:main"
+unofficial-tiktok-tui = "tiktok_api.tui:main"
+
+[tool.setuptools.package-data]
+tiktok_api = ["*.tcss"]
+
+[tool.setuptools.packages.find]
+include = ["tiktok_api*"]

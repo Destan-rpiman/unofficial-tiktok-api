@@ -1,0 +1,23 @@
+[
+  {
+    "name": "sessionid",
+    "value": "PASTE_YOUR_OWN_TIKTOK_SESSIONID_HERE",
+    "domain": ".tiktok.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true
+  },
+  {
+    "name": "msToken",
+    "value": "PASTE_YOUR_OWN_MSTOKEN_HERE",
+    "domain": ".tiktok.com",
+    "path": "/",
+    "secure": true
+  },
+  {
+    "name": "store-country-code",
+    "value": "tr",
+    "domain": ".tiktok.com",
+    "path": "/"
+  }
+]
